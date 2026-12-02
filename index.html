@@ -75,6 +75,10 @@ h1{margin:0; font-size:26px; font-weight:650; letter-spacing:-.01em}
 .cert .meta{display:block; margin-top:5px; font-size:11px; font-weight:600; letter-spacing:.03em; color:var(--accent)}
 .cert .verify{flex:none; width:18px; height:18px; color:var(--muted); transition:color .15s}
 .cert:hover .verify{color:var(--accent)}
+.app-icon{width:48px; height:48px; flex:none; border-radius:14px; background:#0e1016; display:flex; align-items:center; justify-content:center; overflow:hidden; transition:transform .2s}
+.app-icon img{width:100%; height:100%; display:block}
+.app-icon.pad img{width:70%; height:70%}
+.cert:hover .app-icon{transform:scale(1.06) rotate(-3deg)}
 .theme-toggle{
   position:absolute; top:14px; right:14px;
   width:40px; height:40px; border-radius:50%; border:1px solid var(--line);
@@ -159,6 +163,29 @@ body,.card,.links a,.cert{transition:background-color .25s, border-color .25s, c
           <img src="assets/badges/porp.png" alt="PORP badge" width="64" height="64" loading="lazy">
           <span class="info"><strong>PORP</strong><small>Practical OSINT Research Professional</small><span class="meta">TCM Security</span></span>
           <svg class="verify" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="card showcase" id="apps" aria-labelledby="apps-title">
+    <h2 id="apps-title">Web Apps</h2>
+    <div class="group">
+      <h3>Small tools · run entirely in your browser</h3>
+      <ul class="certs">
+        <li><a class="cert" href="/overmapper/" aria-label="Open Overmapper">
+          <span class="app-icon pad"><img src="/overmapper/assets/logo.svg" alt="" width="48" height="48" loading="lazy"></span>
+          <span class="info"><strong>Overmapper</strong><small>GPX track + photo → shareable poster</small></span>
+          <svg class="verify" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a></li>
+        <li><a class="cert" href="/wordler/" aria-label="Open wordler">
+          <span class="app-icon"><img src="/wordler/assets/logo.svg" alt="" width="48" height="48" loading="lazy"></span>
+          <span class="info"><strong>wordler</strong><small>Word clouds from text or CSV data</small></span>
+          <svg class="verify" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a></li>
+        <li><a class="cert" href="/fogler/" aria-label="Open fogler">
+          <span class="app-icon"><img src="/fogler/assets/logo.svg" alt="" width="48" height="48" loading="lazy"></span>
+          <span class="info"><strong>fogler</strong><small>Fog of World data → GPX tracks</small></span>
+          <svg class="verify" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a></li>
       </ul>
     </div>
